@@ -1,0 +1,34 @@
+# ── Python ──────────────────────────────
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ── Node ────────────────────────────────
+node_modules/
+*.tsbuildinfo
+
+# ── Environment ─────────────────────────
+.env
+.env.local
+
+# ── OS ──────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Django generated ───────────────────
+backend/staticfiles/
+backend/static_frontend/
+backend/templates/index.html
+backend/db.sqlite3
+
+# ── Vite / IDE ──────────────────────────
+.vite/
+.idea/
+.vscode/
+*.swp
+*.swo
